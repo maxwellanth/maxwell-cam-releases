@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "name": "Maxwell Cam beta b18",
-  "notes": "Home: glass preview window, record button, More menu.",
-  "source": "5dc3e46",
-  "apk": "apk/MaxwellCam-b18.apk",
-  "size": 25960550
+  "versionCode": 19,
+  "name": "Maxwell Cam beta b19",
+  "notes": "Floating button: tap for quick options after you leave the app",
+  "source": "9782101",
+  "apk": "apk/MaxwellCam-b19.apk",
+  "size": 25976974
 }
