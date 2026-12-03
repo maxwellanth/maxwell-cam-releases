@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "name": "Maxwell Cam beta b17",
-  "notes": "Settings in the new liquid glass + woodland look.",
-  "source": "13fa859",
-  "apk": "apk/MaxwellCam-b17.apk",
-  "size": 25944162
+  "versionCode": 18,
+  "name": "Maxwell Cam beta b18",
+  "notes": "Home: glass preview window, record button, More menu.",
+  "source": "5dc3e46",
+  "apk": "apk/MaxwellCam-b18.apk",
+  "size": 25960550
 }
