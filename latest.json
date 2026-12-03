@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "name": "Maxwell Cam beta b15",
-  "notes": "New one-page Settings + Maxwell Cam icon.",
-  "source": "1ab234d",
-  "apk": "apk/MaxwellCam-b15.apk",
-  "size": 25944166
+  "versionCode": 17,
+  "name": "Maxwell Cam beta b17",
+  "notes": "Settings in the new liquid glass + woodland look.",
+  "source": "13fa859",
+  "apk": "apk/MaxwellCam-b17.apk",
+  "size": 25944162
 }
