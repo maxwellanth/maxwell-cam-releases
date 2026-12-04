@@ -167,6 +167,14 @@
       "notes": [
         "Liquid glass experiment (rolled back in b45)"
       ]
+    },
+    {
+      "versionCode": 45,
+      "name": "Maxwell Cam beta b45",
+      "notes": [
+        "Back to the b43 look you liked better",
+        "Liquid glass is saved and can come back piece by piece"
+      ]
     }
   ]
 }
