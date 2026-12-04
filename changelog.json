@@ -135,6 +135,13 @@
       "notes": [
         "Screen + selfie: if Android blocks it, a dialog shows the full reason with a Copy button"
       ]
+    },
+    {
+      "versionCode": 38,
+      "name": "Maxwell Cam beta b38",
+      "notes": [
+        "Fix: Screen + selfie failed to start after tapping Share screen on Android 17"
+      ]
     }
   ]
 }

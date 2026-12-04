@@ -1,8 +1,8 @@
 {
-  "versionCode": 37,
-  "name": "Maxwell Cam beta b37",
-  "notes": "Screen + selfie: if Android blocks it, a dialog shows the full reason with a Copy button",
-  "source": "49f8e32",
-  "apk": "apk/MaxwellCam-b37.apk",
+  "versionCode": 38,
+  "name": "Maxwell Cam beta b38",
+  "notes": "Fix: Screen + selfie failed to start after tapping Share screen on Android 17",
+  "source": "f50b4a8",
+  "apk": "apk/MaxwellCam-b38.apk",
   "size": 26870089
 }
