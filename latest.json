@@ -1,8 +1,8 @@
 {
-  "versionCode": 26,
-  "name": "Maxwell Cam beta b26",
-  "notes": "Steadier video in Both-cameras mode (stabilization on) | New: Settings > Camera > Copy phone report, so Maxwell Cam can be tuned to your exact phone",
-  "source": "aa75403",
-  "apk": "apk/MaxwellCam-b26.apk",
-  "size": 25995066
+  "versionCode": 29,
+  "name": "Maxwell Cam beta b29",
+  "notes": "New: tap the floating button > Screen + selfie to record your screen with your front camera in the corner, plus mic | Stop it from the floating button or the notification",
+  "source": "0e4a3a0",
+  "apk": "apk/MaxwellCam-b29.apk",
+  "size": 26028589
 }
