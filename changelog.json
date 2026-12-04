@@ -63,6 +63,14 @@
         "Steady 30 fps in every mode, no more drops indoors",
         "Presets retuned: Lean 720p, Balanced 1080p, Max 1080p at 14 Mbps"
       ]
+    },
+    {
+      "versionCode": 25,
+      "name": "Maxwell Cam beta b25",
+      "notes": [
+        "Shows what's new after every update",
+        "Update button shows the new notes before installing"
+      ]
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "versionCode": 24,
-  "name": "Maxwell Cam beta b24",
-  "notes": "Fix slow-motion dual video; steady 30 fps in every mode",
-  "source": "12b4157",
-  "apk": "apk/MaxwellCam-b24.apk",
-  "size": 25978682
+  "versionCode": 25,
+  "name": "Maxwell Cam beta b25",
+  "notes": "Shows what's new after every update | Update button shows the new notes before installing",
+  "source": "ce09b95",
+  "apk": "apk/MaxwellCam-b25.apk",
+  "size": 25995070
 }
