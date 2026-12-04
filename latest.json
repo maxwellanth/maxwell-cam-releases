@@ -1,8 +1,8 @@
 {
-  "versionCode": 35,
-  "name": "Maxwell Cam beta b35",
-  "notes": "Screen + selfie: if it can't start, the message now says exactly why",
-  "source": "cee1300",
-  "apk": "apk/MaxwellCam-b35.apk",
+  "versionCode": 36,
+  "name": "Maxwell Cam beta b36",
+  "notes": "New Screen + selfie button on Home, right under the tiles. Tap to start, tap again to stop | Upload tile now shows your Google Drive status",
+  "source": "957155e",
+  "apk": "apk/MaxwellCam-b36.apk",
   "size": 26853705
 }

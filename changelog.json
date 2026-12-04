@@ -120,6 +120,14 @@
       "notes": [
         "Screen + selfie: if it can't start, the message now says exactly why"
       ]
+    },
+    {
+      "versionCode": 36,
+      "name": "Maxwell Cam beta b36",
+      "notes": [
+        "New Screen + selfie button on Home, right under the tiles. Tap to start, tap again to stop",
+        "Upload tile now shows your Google Drive status"
+      ]
     }
   ]
 }
