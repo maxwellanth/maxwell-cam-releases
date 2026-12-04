@@ -87,6 +87,13 @@
         "New: tap the floating button > Screen + selfie to record your screen with your front camera in the corner, plus mic",
         "Stop it from the floating button or the notification"
       ]
+    },
+    {
+      "versionCode": 30,
+      "name": "Maxwell Cam beta b30",
+      "notes": [
+        "Floating button: Switch to screen + selfie now shows while you're recording (it saves your camera clip, then starts screen + front camera)"
+      ]
     }
   ]
 }
