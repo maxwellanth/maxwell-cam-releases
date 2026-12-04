@@ -94,6 +94,16 @@
       "notes": [
         "Floating button: Switch to screen + selfie now shows while you're recording (it saves your camera clip, then starts screen + front camera)"
       ]
+    },
+    {
+      "versionCode": 33,
+      "name": "Maxwell Cam beta b33",
+      "notes": [
+        "New: Google Drive upload. Settings > Google Drive > Connect, and every clip lands in Drive > Maxwell Cam > the street address where you recorded it",
+        "Uploads on Wi-Fi by default",
+        "switch on 'Only while charging' to save battery",
+        "Local copies stay, so Google Photos still backs them up"
+      ]
     }
   ]
 }
