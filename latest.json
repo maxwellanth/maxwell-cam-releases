@@ -1,8 +1,8 @@
 {
-  "versionCode": 34,
-  "name": "Maxwell Cam beta b34",
-  "notes": "Tuned for your Galaxy S25 Ultra: steadier video (stabilization that works with Maxwell Cam's camera path) | Sharper, cleaner video: the camera now uses its video processing instead of viewfinder processing | More detail at the same file size",
-  "source": "5bd40bf",
-  "apk": "apk/MaxwellCam-b34.apk",
+  "versionCode": 35,
+  "name": "Maxwell Cam beta b35",
+  "notes": "Screen + selfie: if it can't start, the message now says exactly why",
+  "source": "cee1300",
+  "apk": "apk/MaxwellCam-b35.apk",
   "size": 26853705
 }

@@ -113,6 +113,13 @@
         "Sharper, cleaner video: the camera now uses its video processing instead of viewfinder processing",
         "More detail at the same file size"
       ]
+    },
+    {
+      "versionCode": 35,
+      "name": "Maxwell Cam beta b35",
+      "notes": [
+        "Screen + selfie: if it can't start, the message now says exactly why"
+      ]
     }
   ]
 }
