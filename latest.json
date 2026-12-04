@@ -1,8 +1,8 @@
 {
-  "versionCode": 38,
-  "name": "Maxwell Cam beta b38",
-  "notes": "Fix: Screen + selfie failed to start after tapping Share screen on Android 17",
-  "source": "f50b4a8",
-  "apk": "apk/MaxwellCam-b38.apk",
-  "size": 26870089
+  "versionCode": 39,
+  "name": "Maxwell Cam beta b39",
+  "notes": "Fix: Screen + selfie now starts. A leftover setting from FadCam was removing the screen-recording permission",
+  "source": "38564e0",
+  "apk": "apk/MaxwellCam-b39.apk",
+  "size": 26870113
 }

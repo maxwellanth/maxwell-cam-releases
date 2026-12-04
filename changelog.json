@@ -142,6 +142,13 @@
       "notes": [
         "Fix: Screen + selfie failed to start after tapping Share screen on Android 17"
       ]
+    },
+    {
+      "versionCode": 39,
+      "name": "Maxwell Cam beta b39",
+      "notes": [
+        "Fix: Screen + selfie now starts. A leftover setting from FadCam was removing the screen-recording permission"
+      ]
     }
   ]
 }
