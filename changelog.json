@@ -160,6 +160,19 @@
         "Settings redesigned as clean grouped lists",
         "Calmer floating button and What's new card"
       ]
+    },
+    {
+      "versionCode": 44,
+      "name": "Maxwell Cam beta b44",
+      "notes": [
+        "Liquid glass: every control bends the live camera behind it, with lens edges and a rainbow rim",
+        "The shine on the glass follows how you tilt the phone",
+        "Mode switcher has a liquid droplet: tap and it flows, drag and it lifts into a magnifier",
+        "Buttons swell, stretch toward your finger and wobble back",
+        "Record button squeezes into a square like jelly",
+        "Settings cards float over a blurred frame from your camera",
+        "Switches in Settings > About to turn liquid glass or tilt off"
+      ]
     }
   ]
 }
