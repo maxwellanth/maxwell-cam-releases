@@ -71,6 +71,14 @@
         "Shows what's new after every update",
         "Update button shows the new notes before installing"
       ]
+    },
+    {
+      "versionCode": 26,
+      "name": "Maxwell Cam beta b26",
+      "notes": [
+        "Steadier video in Both-cameras mode (stabilization on)",
+        "New: Settings > Camera > Copy phone report, so Maxwell Cam can be tuned to your exact phone"
+      ]
     }
   ]
 }
