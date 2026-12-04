@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "name": "Maxwell Cam beta b20",
-  "notes": "Settings shows whether both cameras can record at once",
-  "source": "4f1e3a1",
-  "apk": "apk/MaxwellCam-b20.apk",
-  "size": 25976974
+  "versionCode": 23,
+  "name": "Maxwell Cam beta b23",
+  "notes": "Both cameras + audio by default, live dual preview, swap big camera",
+  "source": "7f57a69",
+  "apk": "apk/MaxwellCam-b23.apk",
+  "size": 25978686
 }
