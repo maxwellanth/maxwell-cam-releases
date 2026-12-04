@@ -1,0 +1,68 @@
+{
+  "entries": [
+    {
+      "versionCode": 14,
+      "name": "b14",
+      "notes": [
+        "One-tap Update button: new builds install from inside the app"
+      ]
+    },
+    {
+      "versionCode": 15,
+      "name": "b15",
+      "notes": [
+        "New one-page Settings",
+        "Maxwell Cam icon"
+      ]
+    },
+    {
+      "versionCode": 17,
+      "name": "b17",
+      "notes": [
+        "Settings redesigned: liquid glass over a woodland backdrop"
+      ]
+    },
+    {
+      "versionCode": 18,
+      "name": "b18",
+      "notes": [
+        "New Home: glass preview window and big record button",
+        "All the extra buttons tucked behind one More button"
+      ]
+    },
+    {
+      "versionCode": 19,
+      "name": "b19",
+      "notes": [
+        "Floating button: after you leave the app, tap it for quick options",
+        "Record, stop, pause, mic, flip camera and flashlight without opening the app"
+      ]
+    },
+    {
+      "versionCode": 20,
+      "name": "b20",
+      "notes": [
+        "Settings shows whether your phone can run both cameras at once"
+      ]
+    },
+    {
+      "versionCode": 23,
+      "name": "b23",
+      "notes": [
+        "Both cameras + mic record by default",
+        "Live preview of both cameras",
+        "Swap which camera is big: Home tile, floating button or Settings",
+        "Both-camera videos now save to DCIM/Maxwell Cam with 5-minute segments"
+      ]
+    },
+    {
+      "versionCode": 24,
+      "name": "b24",
+      "notes": [
+        "Fixed slow-motion playback in both-camera videos",
+        "Steady 30 fps in every mode, no more drops indoors",
+        "Presets retuned: Lean 720p, Balanced 1080p, Max 1080p at 14 Mbps"
+      ]
+    }
+  ]
+}
