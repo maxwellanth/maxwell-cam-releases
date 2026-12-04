@@ -1,8 +1,8 @@
 {
-  "versionCode": 39,
-  "name": "Maxwell Cam beta b39",
-  "notes": "Fix: Screen + selfie now starts. A leftover setting from FadCam was removing the screen-recording permission",
-  "source": "38564e0",
-  "apk": "apk/MaxwellCam-b39.apk",
+  "versionCode": 43,
+  "name": "Maxwell Cam beta b43",
+  "notes": "New look: full-screen camera with floating glass controls | Modes: Both \u00b7 Back \u00b7 Front \u00b7 Screen (tap or swipe) | Camera-style record button and last-clip thumbnail | Settings redesigned as clean grouped lists | Calmer floating button and What's new card",
+  "source": "edaf8aa",
+  "apk": "apk/MaxwellCam-b43.apk",
   "size": 26870113
 }
