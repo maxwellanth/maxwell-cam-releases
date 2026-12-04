@@ -128,6 +128,13 @@
         "New Screen + selfie button on Home, right under the tiles. Tap to start, tap again to stop",
         "Upload tile now shows your Google Drive status"
       ]
+    },
+    {
+      "versionCode": 37,
+      "name": "Maxwell Cam beta b37",
+      "notes": [
+        "Screen + selfie: if Android blocks it, a dialog shows the full reason with a Copy button"
+      ]
     }
   ]
 }
