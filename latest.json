@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "name": "Maxwell Cam beta b23",
-  "notes": "Both cameras + audio by default, live dual preview, swap big camera",
-  "source": "7f57a69",
-  "apk": "apk/MaxwellCam-b23.apk",
-  "size": 25978686
+  "versionCode": 24,
+  "name": "Maxwell Cam beta b24",
+  "notes": "Fix slow-motion dual video; steady 30 fps in every mode",
+  "source": "12b4157",
+  "apk": "apk/MaxwellCam-b24.apk",
+  "size": 25978682
 }
