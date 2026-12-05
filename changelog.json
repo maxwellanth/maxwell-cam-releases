@@ -175,6 +175,14 @@
         "Back to the b43 look you liked better",
         "Liquid glass is saved and can come back piece by piece"
       ]
+    },
+    {
+      "versionCode": 46,
+      "name": "TegrityCam b46",
+      "notes": [
+        "Now called TegrityCam",
+        "Update pill shows \u2b06 and the build number"
+      ]
     }
   ]
 }

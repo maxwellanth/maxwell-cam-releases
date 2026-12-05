@@ -1,8 +1,8 @@
 {
-  "versionCode": 45,
-  "name": "Maxwell Cam beta b45",
-  "notes": "Back to the b43 look you liked better | Liquid glass is saved and can come back piece by piece",
-  "source": "f850bf3",
-  "apk": "apk/MaxwellCam-b45.apk",
-  "size": 26870113
+  "versionCode": 46,
+  "name": "TegrityCam b46",
+  "notes": "Now called TegrityCam | Update pill shows \u2b06 and the build number",
+  "source": "5b03980",
+  "apk": "apk/MaxwellCam-b46.apk",
+  "size": 26870105
 }
