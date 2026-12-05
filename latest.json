@@ -1,8 +1,8 @@
 {
-  "versionCode": 46,
-  "name": "TegrityCam b46",
-  "notes": "Now called TegrityCam | Update pill shows \u2b06 and the build number",
-  "source": "5b03980",
-  "apk": "apk/MaxwellCam-b46.apk",
-  "size": 26870105
+  "versionCode": 47,
+  "name": "TegrityCam b47",
+  "notes": "\u2726 AI insights beside every clip: topics, to-dos, questions for you | \ud83c\udf99 Speech \u2192 text on your phone, free; only text goes to Claude on your key | \ud83d\udd11 Add your Claude key in Settings \u203a AI insights",
+  "source": "f6a87ae",
+  "apk": "apk/MaxwellCam-b47.apk",
+  "size": 26902873
 }

@@ -183,6 +183,16 @@
         "Now called TegrityCam",
         "Update pill shows \u2b06 and the build number"
       ]
+    },
+    {
+      "versionCode": 47,
+      "name": "TegrityCam b47",
+      "notes": [
+        "\u2726 AI insights beside every clip: topics, to-dos, questions for you",
+        "\ud83c\udf99 Speech \u2192 text on your phone, free",
+        "only text goes to Claude on your key",
+        "\ud83d\udd11 Add your Claude key in Settings \u203a AI insights"
+      ]
     }
   ]
 }
